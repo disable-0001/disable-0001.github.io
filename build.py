@@ -5,7 +5,8 @@ PAGES=["ebay-sold-prices-api","real-discount-checker","sneaker-price-api","sneak
 S=[("Tools for people who buy sneakers","HYPEIBIZA","https://hypeibiza.com/en",[
  (B+"sneaker-size-charts/","Sneaker size converter","Pick a pair that fits you and see the same size at 15 brands. English, Spanish, French, German."),
  (B+"real-discount-checker/","Real discount calculator","Compares a sale price with the earlier prices of the same product. English, Spanish, Portuguese, French, German."),
- (B+"tiendas-zapatillas-envio-devoluciones/","Delivery and returns at Spanish sneaker shops","Delivery cost calculator, with pages for the Canary and Balearic Islands. In Spanish."),
+ (B+"tiendas-zapatillas-envio-devoluciones/","Gastos de envío de 71 tiendas de zapatillas","Delivery and returns at Spanish sneaker shops, with pages for the Canary and Balearic Islands. In Spanish."),
+ (B+"tiendas-zapatillas-envio-devoluciones/en/","Delivery costs of 71 sneaker shops in Spain","With pages for the Canary Islands and for Mallorca, Ibiza and Menorca. In English."),
  (B+"sneaker-price-data/","Wait or buy now?","How often the prices of a brand or model fall after 30 and 90 days. English, Spanish, French, German."),
  (B+"sneaker-price-data/launch-price/","Launch price by model","The US list price of 56 models in 2019 and in 2025, with the change in euros. English, Spanish, French, German."),
  (B+"sneaker-price-data/cheapest-shop/","Which sneaker shop is the cheapest?","How often each shop has the lowest price for the same product. English, Spanish, French, German."),
