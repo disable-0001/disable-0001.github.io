@@ -15,7 +15,7 @@ S=[("Tools for people who buy sneakers","HYPEIBIZA","https://hypeibiza.com/en",[
 ("Tools for people who sell sneakers","RestocksAIO","https://restock.gg/",[
  (B+"sneaker-marketplace-fees/","StockX, GOAT, eBay or WeTheNew: payout calculator","Shows what a seller keeps on each site, for seven countries. English, German, French, Spanish, Italian, Dutch."),
  (B+"trading-card-fees/","Trading card fees","What a card seller keeps on Cardmarket, CardTrader, TCGplayer and eBay. English, German, French, Spanish, Italian."),
- (B+"sneaker-listing-text/","Sneaker listing text generator","A title and a description for Vinted, Wallapop or eBay in eight languages. English, German, French, Spanish, Italian."),
+ (B+"sneaker-listing-text/","Sneaker listing text generator","A title and a description for Vinted, Wallapop or eBay in eight languages. English, German, French, Spanish, Italian, Dutch, Polish, Portuguese."),
  (B+"vinted-fee-calculator/","Vinted fee calculator","The total of the buyer and the item price for a total offer, in 26 countries. English, French, German, Italian, Spanish, Dutch, Polish, Portuguese."),
  (G+"reseller-inventory-tracker","Inventory and profit spreadsheet","A free tracker for Google Sheets and Excel in six languages."),
  (G+"vat-margin-scheme-calculator","VAT margin scheme calculator","A script and a spreadsheet for the EU margin scheme in seven languages.")]),
