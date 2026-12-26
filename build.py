@@ -1,7 +1,7 @@
 """python build.py: writes index.html, sitemap.xml and robots.txt."""
 import html,re,urllib.request
 B="https://disable-0001.github.io/"; G="https://github.com/disable-0001/"
-PAGES=["ebay-sold-prices-api","real-discount-checker","sneaker-box-label-reader","sneaker-marketplace-fees","sneaker-size-charts","tiendas-zapatillas-envio-devoluciones"]
+PAGES=["ebay-sold-prices-api","real-discount-checker","sneaker-price-api","sneaker-box-label-reader","sneaker-marketplace-fees","sneaker-size-charts","tiendas-zapatillas-envio-devoluciones"]
 S=[("Tools for people who buy sneakers","HYPEIBIZA","https://hypeibiza.com/en",[
  (B+"sneaker-size-charts/","Sneaker size converter","Pick a pair that fits you and see the same size at 15 brands. English, Spanish, French, German."),
  (B+"real-discount-checker/","Real discount calculator","Compares a sale price with the earlier prices of the same product. English, Spanish, Portuguese, French, German."),
@@ -19,6 +19,7 @@ S=[("Tools for people who buy sneakers","HYPEIBIZA","https://hypeibiza.com/en",[
  (G+"barcodes-gg-mcp","Barcodes.gg MCP server","Sneaker barcode and style code lookup for AI assistants."),
  (G+"stockx-goat-price-compare","StockX and GOAT price comparison","Asks per size from both sites in one script."),
  (G+"ebay-sold-prices-mcp-server","eBay sold prices MCP server","Sold listings of 16 eBay sites for AI assistants."),
+ (B+"sneaker-price-api/","Sneaker price API cost calculator","Monthly plans of five APIs with StockX and GOAT prices for your number of sneakers. English, Spanish, German."),
  (B+"ebay-sold-prices-api/","How to get eBay sold prices with an API","Compares the routes and builds the request in curl, Python and JavaScript. English, German."),
  (G+"sneaker-resale-data","Sneaker resale data","An open catalogue of 13,048 style codes.")])]
 e=html.escape
