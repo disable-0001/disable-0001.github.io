@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://disable-0001.github.io/</loc></url>
+<url><loc>https://disable-0001.github.io/barcode-validator/</loc></url>
+<url><loc>https://disable-0001.github.io/barcode-validator/de/</loc></url>
+<url><loc>https://disable-0001.github.io/barcode-validator/es/</loc></url>
+<url><loc>https://disable-0001.github.io/barcode-validator/fr/</loc></url>
 <url><loc>https://disable-0001.github.io/ebay-sold-prices-api/</loc></url>
 <url><loc>https://disable-0001.github.io/ebay-sold-prices-api/de/</loc></url>
 <url><loc>https://disable-0001.github.io/real-discount-checker/</loc></url>
@@ -50,6 +54,9 @@
 <url><loc>https://disable-0001.github.io/tiendas-zapatillas-envio-devoluciones/</loc></url>
 <url><loc>https://disable-0001.github.io/tiendas-zapatillas-envio-devoluciones/canarias/</loc></url>
 <url><loc>https://disable-0001.github.io/tiendas-zapatillas-envio-devoluciones/baleares/</loc></url>
+<url><loc>https://disable-0001.github.io/tiendas-zapatillas-envio-devoluciones/en/</loc></url>
+<url><loc>https://disable-0001.github.io/tiendas-zapatillas-envio-devoluciones/en/canary-islands/</loc></url>
+<url><loc>https://disable-0001.github.io/tiendas-zapatillas-envio-devoluciones/en/balearic-islands/</loc></url>
 <url><loc>https://disable-0001.github.io/trading-card-fees/</loc></url>
 <url><loc>https://disable-0001.github.io/trading-card-fees/de/</loc></url>
 <url><loc>https://disable-0001.github.io/trading-card-fees/fr/</loc></url>
