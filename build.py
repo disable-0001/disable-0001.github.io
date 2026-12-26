@@ -1,7 +1,7 @@
 """python build.py: writes index.html, sitemap.xml and robots.txt."""
 import html,re,urllib.request
 B="https://disable-0001.github.io/"; G="https://github.com/disable-0001/"
-PAGES=["ebay-sold-prices-api","real-discount-checker","sneaker-price-api","sneaker-price-data","sneaker-box-label-reader","sneaker-marketplace-fees","sneaker-size-charts","tiendas-zapatillas-envio-devoluciones","vinted-fee-calculator"]
+PAGES=["ebay-sold-prices-api","real-discount-checker","sneaker-price-api","sneaker-price-data","sneaker-resale-data","sneaker-box-label-reader","sneaker-marketplace-fees","sneaker-size-charts","tiendas-zapatillas-envio-devoluciones","vinted-fee-calculator"]
 S=[("Tools for people who buy sneakers","HYPEIBIZA","https://hypeibiza.com/en",[
  (B+"sneaker-size-charts/","Sneaker size converter","Pick a pair that fits you and see the same size at 15 brands. English, Spanish, French, German."),
  (B+"real-discount-checker/","Real discount calculator","Compares a sale price with the earlier prices of the same product. English, Spanish, Portuguese, French, German."),
@@ -16,6 +16,7 @@ S=[("Tools for people who buy sneakers","HYPEIBIZA","https://hypeibiza.com/en",[
  (G+"vat-margin-scheme-calculator","VAT margin scheme calculator","A script and a spreadsheet for the EU margin scheme in seven languages.")]),
 ("Tools for barcodes and prices","Barcodes.gg","https://barcodes.gg/",[
  (B+"sneaker-box-label-reader/","What does the barcode on a shoe box mean?","Reads the barcode, style code, size and country of a label. English, German, French, Spanish, Indonesian."),
+ (B+"sneaker-resale-data/","Do these sneakers resell above retail?","StockX asks against the retail price by brand, model and size. English, German, French, Spanish."),
  (G+"barcode-lookup-google-sheets","Barcode lookup in Google Sheets","A spreadsheet template that fills in the product of each barcode."),
  (G+"barcode-validator","Barcode validator","Checks UPC, EAN and GTIN check digits."),
  (G+"barcodes-gg-mcp","Barcodes.gg MCP server","Sneaker barcode and style code lookup for AI assistants."),
