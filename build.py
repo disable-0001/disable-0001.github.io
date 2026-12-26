@@ -4,7 +4,7 @@ B="https://disable-0001.github.io/"; G="https://github.com/disable-0001/"
 PAGES=["barcode-lookup-api-comparison","barcode-validator","ebay-sold-prices-api","real-discount-checker","sneaker-price-api","sneaker-price-data","sneaker-resale-data","sneaker-box-label-reader","sneaker-listing-text","sneaker-marketplace-fees","sneaker-size-charts","tiendas-zapatillas-envio-devoluciones","trading-card-fees","vinted-fee-calculator"]
 S=[("Tools for people who buy sneakers","HYPEIBIZA","https://hypeibiza.com/en",[
  (B+"sneaker-size-charts/","Sneaker size converter","Pick a pair that fits you and see the same size at 15 brands. English, Spanish, French, German, Italian, Portuguese, Dutch, Polish."),
- (B+"real-discount-checker/","Real discount calculator","Compares a sale price with the earlier prices of the same product. English, Spanish, Portuguese, French, German."),
+ (B+"real-discount-checker/","Real discount calculator","Compares a sale price with the earlier prices of the same product. English, Spanish, Portuguese, French, German, Italian, Dutch."),
  (B+"tiendas-zapatillas-envio-devoluciones/","Gastos de envío de 71 tiendas de zapatillas","Delivery and returns at Spanish sneaker shops, with pages for the Canary and Balearic Islands. In Spanish."),
  (B+"tiendas-zapatillas-envio-devoluciones/en/","Delivery costs of 71 sneaker shops in Spain","With pages for the Canary Islands and for Mallorca, Ibiza and Menorca. In English."),
  (B+"sneaker-price-data/","Wait or buy now?","How often the prices of a brand or model fall after 30 and 90 days. English, Spanish, French, German."),
