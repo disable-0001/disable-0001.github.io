@@ -23,7 +23,7 @@ S=[("Tools for people who buy sneakers","HYPEIBIZA","https://hypeibiza.com/en",[
  (B+"sneaker-box-label-reader/","What does the barcode on a shoe box mean?","Reads the barcode, style code, size and country of a label. English, German, French, Spanish, Indonesian."),
  (B+"sneaker-resale-data/","Do these sneakers resell above retail?","StockX asks against the retail price by brand, model and size. English, German, French, Spanish."),
  (G+"barcode-lookup-google-sheets","Barcode lookup in Google Sheets","A spreadsheet template that fills in the product of each barcode."),
- (B+"barcode-validator/","Repair barcodes that Excel changed","Puts lost zeros back in a column of UPC, EAN or GTIN codes and checks each one. English, German, Spanish, French."),
+ (B+"barcode-validator/","Repair barcodes that Excel changed","Puts lost zeros back in a column of UPC, EAN or GTIN codes and checks each one. English, German, Spanish, French, Italian, Dutch, Polish, Portuguese."),
  (G+"barcodes-gg-mcp","Barcodes.gg MCP server","Sneaker barcode and style code lookup for AI assistants."),
  (G+"stockx-goat-price-compare","StockX and GOAT price comparison","Asks per size from both sites in one script."),
  (G+"ebay-sold-prices-mcp-server","eBay sold prices MCP server","Sold listings of 16 eBay sites for AI assistants."),
