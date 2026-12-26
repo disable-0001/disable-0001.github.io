@@ -1,11 +1,12 @@
 """python build.py: writes index.html, sitemap.xml and robots.txt."""
 import html,re,urllib.request
 B="https://disable-0001.github.io/"; G="https://github.com/disable-0001/"
-PAGES=["ebay-sold-prices-api","real-discount-checker","sneaker-price-api","sneaker-box-label-reader","sneaker-marketplace-fees","sneaker-size-charts","tiendas-zapatillas-envio-devoluciones","vinted-fee-calculator"]
+PAGES=["ebay-sold-prices-api","real-discount-checker","sneaker-price-api","sneaker-price-data","sneaker-box-label-reader","sneaker-marketplace-fees","sneaker-size-charts","tiendas-zapatillas-envio-devoluciones","vinted-fee-calculator"]
 S=[("Tools for people who buy sneakers","HYPEIBIZA","https://hypeibiza.com/en",[
  (B+"sneaker-size-charts/","Sneaker size converter","Pick a pair that fits you and see the same size at 15 brands. English, Spanish, French, German."),
  (B+"real-discount-checker/","Real discount calculator","Compares a sale price with the earlier prices of the same product. English, Spanish, Portuguese, French, German."),
  (B+"tiendas-zapatillas-envio-devoluciones/","Delivery and returns at Spanish sneaker shops","Delivery cost calculator, with pages for the Canary and Balearic Islands. In Spanish."),
+ (B+"sneaker-price-data/","Wait or buy now?","How often the prices of a brand or model fall after 30 and 90 days. English, Spanish, French, German."),
  (G+"sneaker-price-data","Sneaker price data","The open tables of the HYPEIBIZA price studies, as CSV."),
  (G+"hypeibiza-mcp","HYPEIBIZA MCP server","Sneaker prices, offers and size conversion for AI assistants.")]),
 ("Tools for people who sell sneakers","RestocksAIO","https://restock.gg/",[
