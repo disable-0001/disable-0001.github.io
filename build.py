@@ -21,7 +21,7 @@ S=[("Tools for people who buy sneakers","HYPEIBIZA","https://hypeibiza.com/en",[
  (G+"vat-margin-scheme-calculator","VAT margin scheme calculator","A script and a spreadsheet for the EU margin scheme in seven languages.")]),
 ("Tools for barcodes and prices","Barcodes.gg","https://barcodes.gg/",[
  (B+"sneaker-box-label-reader/","What does the barcode on a shoe box mean?","Reads the barcode, style code, size and country of a label. English, German, French, Spanish, Italian, Portuguese, Dutch, Polish, Indonesian."),
- (B+"sneaker-resale-data/","Do these sneakers resell above retail?","StockX asks against the retail price by brand, model and size. English, German, French, Spanish."),
+ (B+"sneaker-resale-data/","Do these sneakers resell above retail?","StockX asks against the retail price by brand, model and size. English, German, French, Spanish, Italian, Dutch."),
  (G+"barcode-lookup-google-sheets","Barcode lookup in Google Sheets","A spreadsheet template that fills in the product of each barcode."),
  (B+"barcode-lookup-api-comparison/","Barcode lookup API comparison","Price and free limits of six APIs that turn a UPC or EAN into a product. English, German, Spanish, French."),
  (B+"barcode-validator/","Repair barcodes that Excel changed","Puts lost zeros back in a column of UPC, EAN or GTIN codes and checks each one. English, German, Spanish, French, Italian, Dutch, Polish, Portuguese."),
