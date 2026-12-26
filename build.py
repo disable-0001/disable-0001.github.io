@@ -1,7 +1,7 @@
 """python build.py: writes index.html, sitemap.xml and robots.txt."""
 import html,re,urllib.request
 B="https://disable-0001.github.io/"; G="https://github.com/disable-0001/"
-PAGES=["ebay-sold-prices-api","real-discount-checker","sneaker-price-api","sneaker-price-data","sneaker-resale-data","sneaker-box-label-reader","sneaker-marketplace-fees","sneaker-size-charts","tiendas-zapatillas-envio-devoluciones","vinted-fee-calculator"]
+PAGES=["ebay-sold-prices-api","real-discount-checker","sneaker-price-api","sneaker-price-data","sneaker-resale-data","sneaker-box-label-reader","sneaker-marketplace-fees","sneaker-size-charts","tiendas-zapatillas-envio-devoluciones","trading-card-fees","vinted-fee-calculator"]
 S=[("Tools for people who buy sneakers","HYPEIBIZA","https://hypeibiza.com/en",[
  (B+"sneaker-size-charts/","Sneaker size converter","Pick a pair that fits you and see the same size at 15 brands. English, Spanish, French, German."),
  (B+"real-discount-checker/","Real discount calculator","Compares a sale price with the earlier prices of the same product. English, Spanish, Portuguese, French, German."),
@@ -13,6 +13,7 @@ S=[("Tools for people who buy sneakers","HYPEIBIZA","https://hypeibiza.com/en",[
  (G+"hypeibiza-mcp","HYPEIBIZA MCP server","Sneaker prices, offers and size conversion for AI assistants.")]),
 ("Tools for people who sell sneakers","RestocksAIO","https://restock.gg/",[
  (B+"sneaker-marketplace-fees/","StockX, GOAT, eBay or WeTheNew: payout calculator","Shows what a seller keeps on each site, for seven countries. English, German, French, Spanish, Italian, Dutch."),
+ (B+"trading-card-fees/","Trading card fees","What a card seller keeps on Cardmarket, CardTrader, TCGplayer and eBay. English, German, French, Spanish, Italian."),
  (B+"vinted-fee-calculator/","Vinted fee calculator","The total of the buyer and the item price for a total offer, in 26 countries. English, French, German, Italian, Spanish, Dutch, Polish, Portuguese."),
  (G+"reseller-inventory-tracker","Inventory and profit spreadsheet","A free tracker for Google Sheets and Excel in six languages."),
  (G+"vat-margin-scheme-calculator","VAT margin scheme calculator","A script and a spreadsheet for the EU margin scheme in seven languages.")]),
