@@ -7,6 +7,8 @@ S=[("Tools for people who buy sneakers","HYPEIBIZA","https://hypeibiza.com/en",[
  (B+"real-discount-checker/","Real discount calculator","Compares a sale price with the earlier prices of the same product. English, Spanish, Portuguese, French, German."),
  (B+"tiendas-zapatillas-envio-devoluciones/","Delivery and returns at Spanish sneaker shops","Delivery cost calculator, with pages for the Canary and Balearic Islands. In Spanish."),
  (B+"sneaker-price-data/","Wait or buy now?","How often the prices of a brand or model fall after 30 and 90 days. English, Spanish, French, German."),
+ (B+"sneaker-price-data/launch-price/","Launch price by model","The US list price of 56 models in 2019 and in 2025, with the change in euros. English, Spanish, French, German."),
+ (B+"sneaker-price-data/cheapest-shop/","Which sneaker shop is the cheapest?","How often each shop has the lowest price for the same product. English, Spanish, French, German."),
  (G+"sneaker-price-data","Sneaker price data","The open tables of the HYPEIBIZA price studies, as CSV."),
  (G+"hypeibiza-mcp","HYPEIBIZA MCP server","Sneaker prices, offers and size conversion for AI assistants.")]),
 ("Tools for people who sell sneakers","RestocksAIO","https://restock.gg/",[
