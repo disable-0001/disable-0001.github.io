@@ -28,8 +28,8 @@ S=[("Tools for people who buy sneakers","HYPEIBIZA","https://hypeibiza.com/en",[
  (G+"barcodes-gg-mcp","Barcodes.gg MCP server","Sneaker barcode and style code lookup for AI assistants."),
  (G+"stockx-goat-price-compare","StockX and GOAT price comparison","Asks per size from both sites in one script."),
  (G+"ebay-sold-prices-mcp-server","eBay sold prices MCP server","Sold listings of 16 eBay sites for AI assistants."),
- (B+"sneaker-price-api/","Sneaker price API cost calculator","Monthly plans of five APIs with StockX and GOAT prices for your number of sneakers. English, Spanish, German."),
- (B+"ebay-sold-prices-api/","How to get eBay sold prices with an API","Compares the routes and builds the request in curl, Python and JavaScript. English, German."),
+ (B+"sneaker-price-api/","Sneaker price API cost calculator","Monthly plans of five APIs with StockX and GOAT prices for your number of sneakers. English, Spanish, German, French."),
+ (B+"ebay-sold-prices-api/","How to get eBay sold prices with an API","Compares the routes and builds the request in curl, Python and JavaScript. English, German, French, Spanish, Italian."),
  (G+"sneaker-resale-data","Sneaker resale data","An open catalogue of 13,048 style codes.")])]
 e=html.escape
 body="".join(f'<h2>{e(t)}</h2>\n<p>Made by <a href="{u}">{n}</a>.</p>\n<ul>'+"".join(f'<li><a href="{l}">{e(a)}</a><br>{e(d)}</li>' for l,a,d in x)+"</ul>\n" for t,n,u,x in S)
